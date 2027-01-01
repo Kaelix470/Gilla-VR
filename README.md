@@ -1,6 +1,6 @@
 # GILLA VR
 
-I made Android, Quest, and PC ports of GILLA. Phone and tablet don't need a headset. Quest is the VR build. PC is Windows.
+I made Android and PC ports of GILLA. Phone and tablet don't need a headset. Quest is the VR build. PC is Windows.
 
 Built on Tdiz's open source version of GILLA V82 (the Christmas update): https://github.com/Tdiz-1/Gilla-Project-Open-Source
 
@@ -39,7 +39,7 @@ To update, just install the new APK over the old one. Don't uninstall first or y
 3. Run `Gilla.exe`
 4. Plug in a controller
 
-## Controls (PS5)
+## Controls (PS5 controller)
 
 - Left stick: move
 - Right stick: look
